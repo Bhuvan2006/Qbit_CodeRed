@@ -1,0 +1,99 @@
+{
+  "best_config": {
+    "model": "qsvm",
+    "reducer": "select",
+    "k": 8,
+    "map": "iqp",
+    "reps": 1,
+    "beta": 0.25,
+    "C": 0.1,
+    "val_pr_auc": 0.8823942164013884,
+    "kernel_var": 0.026898490362782423,
+    "kernel_mean": 0.7610008943125826,
+    "split": "time"
+  },
+  "kta_quantum": 0.13965014224220637,
+  "kta_rbf": 0.26069719782542056,
+  "noise": [
+    {
+      "exp": "shots",
+      "shots": 128,
+      "p": 0,
+      "frob_err": 0.04083922116817672
+    },
+    {
+      "exp": "shots",
+      "shots": 512,
+      "p": 0,
+      "frob_err": 0.025146317845421286
+    },
+    {
+      "exp": "shots",
+      "shots": 2048,
+      "p": 0,
+      "frob_err": 0.0118543313069378
+    },
+    {
+      "exp": "shots",
+      "shots": 8192,
+      "p": 0,
+      "frob_err": 0.005494967049350981
+    },
+    {
+      "exp": "depolarising",
+      "shots": 4096,
+      "p": 0.001,
+      "frob_err": 0.042841048117429024,
+      "kta": 0.16244119545633606
+    },
+    {
+      "exp": "depolarising",
+      "shots": 4096,
+      "p": 0.005,
+      "frob_err": 0.19448866517932858,
+      "kta": 0.16124960255532259
+    },
+    {
+      "exp": "depolarising",
+      "shots": 4096,
+      "p": 0.01,
+      "frob_err": 0.350254295428373,
+      "kta": 0.15836705332607776
+    },
+    {
+      "exp": "depolarising",
+      "shots": 4096,
+      "p": 0.02,
+      "frob_err": 0.5736076194307251,
+      "kta": 0.15370157403115206
+    },
+    {
+      "exp": "depolarising",
+      "shots": 4096,
+      "p": 0.05,
+      "frob_err": 0.8709809447671074,
+      "kta": 0.1273914044319248
+    },
+    {
+      "exp": "fake_torino",
+      "shots": 4096,
+      "p": NaN,
+      "frob_err": 0.4250874846065258,
+      "kta": 0.20939768019312802
+    },
+    {
+      "exp": "fake_torino+readout_mitigation",
+      "shots": 4096,
+      "p": NaN,
+      "frob_err": 0.348732751379195,
+      "kta": 0.19869622814705792
+    },
+    {
+      "exp": "exact",
+      "shots": 0,
+      "p": 0,
+      "frob_err": 0.0,
+      "kta": 0.1624152001514044
+    }
+  ]
+}

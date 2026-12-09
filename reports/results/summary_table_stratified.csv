@@ -1,0 +1,14 @@
+model,features,n_train,pr_auc,roc_auc,recall@1%fpr,mcc,f1,expected_cost
+Logistic regression,31,full,0.697,0.961,0.873,0.785,0.786,"3,684"
+Random forest,31,full,0.802 ± 0.004,0.951 ± 0.004,0.887 ± 0.014,0.814 ± 0.004,0.814 ± 0.003,"3,572"
+XGBoost,31,full,0.828 ± 0.004,0.970 ± 0.002,0.887 ± 0.000,0.858 ± 0.008,0.856 ± 0.008,"3,541"
+Isolation forest (unsupervised),31,legit only,0.147 ± 0.022,0.958 ± 0.002,0.587 ± 0.035,0.265 ± 0.017,0.259 ± 0.020,"8,455"
+Logistic regression (k=8),8,1000,0.657 ± 0.005,0.951 ± 0.001,0.854 ± 0.008,0.723 ± 0.007,0.722 ± 0.008,"3,911"
+RBF-SVM (k=8),8,1000,0.648 ± 0.046,0.956 ± 0.004,0.865 ± 0.008,0.712 ± 0.015,0.710 ± 0.016,"3,922"
+"QSVM full Gram (ZZ, 8 qubits)",8,1000,0.683 ± 0.005,0.966 ± 0.002,0.856 ± 0.006,0.774 ± 0.012,0.775 ± 0.012,"3,590"
+"Quantum Nyström (8 qubits, M=25)",8,198608,0.684,,,,,
+"RBF Nyström (k=8, M=25)",8,198608,0.673,,,,,
+XGBoost alone (router reference),31 / k,full,0.832,0.968,0.887,0.851,0.848,"3,544"
+Q-Shield: XGBoost + quantum expert,31 / k,full,0.831,0.968,0.887,0.865,0.862,"3,534"
+Control: XGBoost + RBF expert,31 / k,full,0.831,0.968,0.887,0.842,0.840,"3,540"
+Control: XGBoost + linear expert,31 / k,full,0.832,0.968,0.887,0.830,0.830,"3,559"

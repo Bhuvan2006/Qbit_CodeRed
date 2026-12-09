@@ -1,0 +1,41 @@
+{
+  "qsvm": {
+    "model": "qsvm",
+    "reducer": "select",
+    "k": 8,
+    "map": "zz",
+    "reps": 2,
+    "beta": 0.1,
+    "C": 0.1,
+    "val_pr_auc": 0.8365037871715675,
+    "kernel_var": 0.07475841982546723,
+    "kernel_mean": 0.25459678183088613,
+    "split": "stratified"
+  },
+  "rbf_svm": {
+    "model": "rbf_svm",
+    "reducer": "select",
+    "k": 8,
+    "map": "rbf",
+    "reps": 0,
+    "beta": 0.05,
+    "C": 1.0,
+    "val_pr_auc": 0.8219952971531783,
+    "kernel_var": NaN,
+    "kernel_mean": NaN,
+    "split": "stratified"
+  },
+  "logreg_k": {
+    "model": "logreg_k",
+    "reducer": "select",
+    "k": 8,
+    "map": "linear",
+    "reps": 0,
+    "beta": 0.0,
+    "C": 0.1,
+    "val_pr_auc": 0.8047193717474335,
+    "kernel_var": NaN,
+    "kernel_mean": NaN,
+    "split": "stratified"
+  }
+}

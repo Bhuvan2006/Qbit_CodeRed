@@ -1,0 +1,28 @@
+{
+  "time": {
+    "rows_raw": 284807,
+    "duplicates_removed": 1081,
+    "rows": 283726,
+    "fraud": 473,
+    "fraud_rate": 0.001667101358352777,
+    "train_rows": 198608,
+    "train_fraud": 366,
+    "val_rows": 42559,
+    "val_fraud": 55,
+    "test_rows": 42559,
+    "test_fraud": 52
+  },
+  "stratified": {
+    "rows_raw": 284807,
+    "duplicates_removed": 1081,
+    "rows": 283726,
+    "fraud": 473,
+    "fraud_rate": 0.001667101358352777,
+    "train_rows": 198608,
+    "train_fraud": 331,
+    "val_rows": 42559,
+    "val_fraud": 71,
+    "test_rows": 42559,
+    "test_fraud": 71
+  }
+}
